@@ -8,7 +8,7 @@ If you are making 3d assets for your games and want a system for adding componen
 
 ## That sounds complicated!
 
-It isn't! This bulk of this project is and will hopefully always remain around 5 lines of code! Unity's built in bone system for rigged meshes works really well. This program simply utilizes the system in the easiest way imaginable to get the results expected!
+It isn't! The bulk of this project is and will hopefully always remain around 5 lines of code! Unity's built in bone system for rigged meshes works really well. This program simply utilizes the system in the easiest way imaginable to get the results expected!
 
 ## If it is so simple, what is with all these other files/folders?
 
